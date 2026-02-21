@@ -1,0 +1,37 @@
+.root {
+    -fx-background-color: blue;
+}
+.label-title {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: black;
+}
+
+.login-title {
+    -fx-background-color: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: orange;
+}
+
+.text-field {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: black;
+    -fx-prompt-text-fill: black;
+}
+
+.button {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: red;
+    -fx-background-color: black;
+}
+
+.landing-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: green;
+    -fx-alignment: center;
+    -fx-background-color: White;
+}

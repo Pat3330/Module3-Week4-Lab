@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" styleClass="text-field" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <Label layoutX="252.0" layoutY="44.0" prefHeight="32.0" prefWidth="59.0" styleClass="login-title" stylesheets="@styles.css" text="Login" />
+      <TextField layoutX="183.0" layoutY="157.0" prefHeight="43.0" prefWidth="198.0" promptText="Enter Password" styleClass="login-title" stylesheets="@styles.css" />
+      <TextField layoutX="183.0" layoutY="223.0" prefHeight="43.0" prefWidth="198.0" promptText="Enter Username" styleClass="login-title" />
+      <Button layoutX="227.0" layoutY="311.0" mnemonicParsing="false" prefHeight="23.0" prefWidth="131.0" stylesheets="@styles.css" text="Button" />
+   </children>
+</AnchorPane>
